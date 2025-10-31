@@ -1,109 +1,46 @@
-import React from 'react'
-  import User from './components/User.jsx';
-import Card from './components/card.jsx';
-const App = () => {
-   const jobOpenings = [
-  {
-    brandLogo: "https://logo.clearbit.com/google.com",
-    companyName: "Google",
-    datePosted: "5 days ago",
-    postTag: "Full-time",
-    tag2: "Senior Level",
-    pay: "$85/hour",
-    location: "Mumbai, India"
-  },
-  {
-    brandLogo: "https://logo.clearbit.com/meta.com",
-    companyName: "Meta",
-    datePosted: "2 weeks ago",
-    postTag: "Full-time",
-    tag2: "Junior Level",
-    pay: "$60/hour",
-    location: "Bangalore, India"
-  },
-  {
-    brandLogo: "https://logo.clearbit.com/amazon.com",
-    companyName: "Amazon",
-    datePosted: "10 days ago",
-    postTag: "Part-time",
-    tag2: "Senior Level",
-    pay: "$55/hour",
-    location: "Hyderabad, India"
-  },
-  {
-    brandLogo: "https://logo.clearbit.com/apple.com",
-    companyName: "Apple",
-    datePosted: "3 weeks ago",
-    postTag: "Full-time",
-    tag2: "Senior Level",
-    pay: "$90/hour",
-    location: "Mumbai, India"
-  },
-  {
-    brandLogo: "https://logo.clearbit.com/netflix.com",
-    companyName: "Netflix",
-    datePosted: "1 week ago",
-    postTag: "Part-time",
-    tag2: "Junior Level",
-    pay: "$65/hour",
-    location: "Pune, India"
-  },
-  {
-    brandLogo: "https://logo.clearbit.com/microsoft.com",
-    companyName: "Microsoft",
-    datePosted: "4 days ago",
-    postTag: "Full-time",
-    tag2: "Senior Level",
-    pay: "$80/hour",
-    location: "Noida, India"
-  },
-  {
-    brandLogo: "https://logo.clearbit.com/tesla.com",
-    companyName: "Tesla",
-    datePosted: "2 weeks ago",
-    postTag: "Full-time",
-    tag2: "Junior Level",
-    pay: "$70/hour",
-    location: "Mumbai, India"
-  },
-  {
-    brandLogo: "https://logo.clearbit.com/openai.com",
-    companyName: "OpenAI",
-    datePosted: "5 weeks ago",
-    postTag: "Full-time",
-    tag2: "Senior Level",
-    pay: "$100/hour",
-    location: "Remote, India"
-  },
-  {
-    brandLogo: "https://logo.clearbit.com/nvidia.com",
-    companyName: "NVIDIA",
-    datePosted: "10 weeks ago",
-    postTag: "Part-time",
-    tag2: "Junior Level",
-    pay: "$75/hour",
-    location: "Bangalore, India"
-  },
-  {
-    brandLogo: "https://logo.clearbit.com/adobe.com",
-    companyName: "Adobe",
-    datePosted: "6 days ago",
-    postTag: "Full-time",
-    tag2: "Senior Level",
-    pay: "$85/hour",
-    location: "Gurgaon, India"
-  }
-];
+ import Section1 from './components/Section1/Section1'
+import Section2 from './components/Section2/Section2'
 
+const App = () => {
+
+  const users = [
+    {
+      img: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=2576&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+      intro: '',
+      color:'royalblue',
+      tag: 'Satisfied'
+    },
+    {
+      img: 'https://plus.unsplash.com/premium_photo-1661769159995-f3af0089875f?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+      color:'lightseagreen',
+      intro: '',
+      tag: 'Underserved'
+    },
+    {
+      img: 'https://images.unsplash.com/photo-1498758536662-35b82cd15e29?q=80&w=2576&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+      color:'orange',
+      intro: '',
+      tag: 'Underbanked'
+    },
+    {
+      img: 'https://images.unsplash.com/photo-1600275669439-14e40452d20b?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+      color:'pink',
+      intro: '',
+      tag: 'Underwear'
+    },
+    {
+      img:'https://images.unsplash.com/photo-1748785826435-83c5062a5737?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+      intro:'',
+      color:'black',
+      tag:'Average'
+    }
+  ]
   return (
-   <div class = 'parent'> 
-      { jobOpenings.map(function(elem , idx ){
-        return <div key = {idx} > <Card  company = {elem.companyName} post= {elem.postTag} tag2={elem.tag2} brandLogo={elem.brandLogo}  /></div>
-      })}
-    
-   </div>
+    <div>
+      <Section1 users={users} />
+      <Section2 />
+    </div>
   )
 }
 
 export default App
- 
